@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>priyadi@priyadi.net</email>
+		<name>Priyadi Iman Nurcahyo</name>
+	</maintainer>
+	<longdescription lang="en">
+		passkeyd is an opinionated WebAuthn authenticator for Linux that works
+		with any WebAuthn-supported application, including browsers. It supports
+		both TPM-backed and non-TPM credential storage. This package installs
+		the upstream prebuilt x86_64 (glibc) binaries.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">bjn7/passkeyd</remote-id>
+		<bugs-to>https://github.com/bjn7/passkeyd/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
